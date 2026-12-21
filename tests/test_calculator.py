@@ -107,7 +107,6 @@ class TestAddition:
         assert result == pytest.approx(expected)
 
     def test_add_outside_range(self):
-        # TODO: Implement
         # Arrange
         calc = Calculator()
         a = 1000001
@@ -116,7 +115,6 @@ class TestAddition:
         assert pytest.raises(InvalidInputException, lambda: calc.add(a, b))
 
     def test_add_outside_range_2(self):
-        # TODO: Implement
         # Arrange
         calc = Calculator()
         a = 1000000
@@ -129,7 +127,6 @@ class TestAddition:
 class TestSubtraction:
 
     def test_subtract_positive_numbers(self):
-        # TODO: Implement
         # Arrange
         calc = Calculator()
         a = 2.5
@@ -143,7 +140,6 @@ class TestSubtraction:
         assert result == pytest.approx(expected)
 
     def test_subtract_negative_numbers(self):
-        # TODO: Implement
         # Arrange
         calc = Calculator()
         a = -2.5
@@ -157,7 +153,6 @@ class TestSubtraction:
         assert result == pytest.approx(expected)
 
     def test_subtract_positive_negative(self):
-        # TODO: Implement
         # Arrange
         calc = Calculator()
         a = 2.5
@@ -171,7 +166,6 @@ class TestSubtraction:
         assert result == pytest.approx(expected)
 
     def test_subtract_negative_positive(self):
-        # TODO: Implement
         # Arrange
         calc = Calculator()
         a = -2.5
@@ -185,7 +179,6 @@ class TestSubtraction:
         assert result == pytest.approx(expected)
 
     def test_subtract_positive_zero(self):
-        # TODO: Implement
         # Arrange
         calc = Calculator()
         a = 2.5
@@ -199,7 +192,6 @@ class TestSubtraction:
         assert result == pytest.approx(expected)
 
     def test_subtract_zero_positive(self):
-        # TODO: Implement
         # Arrange
         calc = Calculator()
         a = 0
@@ -213,7 +205,6 @@ class TestSubtraction:
         assert result == pytest.approx(expected)
 
     def test_subtract_zero_negative(self):
-        # TODO: Implement
         # Arrange
         calc = Calculator()
         a = 0
@@ -227,7 +218,6 @@ class TestSubtraction:
         assert result == pytest.approx(expected)
 
     def test_subtract_outside_range(self):
-        # TODO: Implement
         # Arrange
         calc = Calculator()
         a = 1000001
@@ -236,7 +226,6 @@ class TestSubtraction:
         assert pytest.raises(InvalidInputException, lambda: calc.subtract(a, b))
 
     def test_subtract_outside_range_2(self):
-        # TODO: Implement
         # Arrange
         calc = Calculator()
         a = 1000000
@@ -249,7 +238,6 @@ class TestMultiplication:
 
     def test_multiply_positive_numbers(self):
         """Test multiplying positive numbers."""
-        # TODO: Implement
         # Arrange
         calc = Calculator()
         a = 2.5
@@ -263,7 +251,6 @@ class TestMultiplication:
         assert result == pytest.approx(expected)
 
     def test_multiply_outside_range(self):
-        # TODO: Implement
         # Arrange
         calc = Calculator()
         a = 1000001
@@ -272,7 +259,6 @@ class TestMultiplication:
         assert pytest.raises(InvalidInputException, lambda: calc.multiply(a, b))
 
     def test_multiply_outside_range_2(self):
-        # TODO: Implement
         # Arrange
         calc = Calculator()
         a = 1000000
@@ -284,7 +270,6 @@ class TestDivision:
     """Tests for the divide method."""
 
     def test_divide_positive_numbers(self):
-        # TODO: Implement
         # Arrange
         calc = Calculator()
         a = 2.5
@@ -298,7 +283,6 @@ class TestDivision:
         assert result == pytest.approx(expected)
 
     def test_divide_negative_numbers(self):
-        # TODO: Implement
         # Arrange
         calc = Calculator()
         a = 2.5
@@ -312,7 +296,6 @@ class TestDivision:
         assert result == pytest.approx(expected)
 
     def test_divide_zero(self):
-        # TODO: Implement
         # Arrange
         calc = Calculator()
         a = 2.5
@@ -323,7 +306,6 @@ class TestDivision:
             calc.divide(a, b)
 
     def test_divide_outside_range(self):
-        # TODO: Implement
         # Arrange
         calc = Calculator()
         a = 1000001
@@ -332,7 +314,6 @@ class TestDivision:
         assert pytest.raises(InvalidInputException, lambda: calc.divide(a, b))
 
     def test_divide_outside_range_2(self):
-        # TODO: Implement
         # Arrange
         calc = Calculator()
         a = 1000000
