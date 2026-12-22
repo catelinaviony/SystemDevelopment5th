@@ -7,7 +7,6 @@ MIN_VALUE = -1000000
 
 class InvalidInputException(Exception):
     """Exception raised when input values are outside the valid range."""
-    pass
 
 
 class Calculator:
@@ -21,15 +20,15 @@ class Calculator:
         Raises:
              InvalidInputException: If any input is > 1000000 and < -1000000
         """
-        for values in values:
-            if values < MIN_VALUE or values > MAX_VALUE:
+        for value in values:
+            if value < MIN_VALUE or value > MAX_VALUE:
                 raise InvalidInputException(
-                    f"Input value {values} is outside valid range "
+                    f"Input value {value} is outside valid range "
                     f"({MIN_VALUE}, {MAX_VALUE})"
                 )
-            if values == None:
+            if value == None:
                 raise InvalidInputException(
-                    f"Input value {values} is empty"
+                    f"Input value {value} is empty"
                 )
 
     def add(self, a, b):
