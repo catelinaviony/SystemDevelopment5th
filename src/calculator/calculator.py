@@ -5,6 +5,7 @@ A simple calculator module with basic arithmetic operations.
 MAX_VALUE = 1000000
 MIN_VALUE = -1000000
 
+
 class InvalidInputException(Exception):
     """Exception raised when input values are outside the valid range."""
 
@@ -13,7 +14,7 @@ class Calculator:
     """Calculator class providing basic arithmetic operations."""
 
     def _validate_input(self, *values):
-        """ Validate that all input values are within the acceptable range.
+        """Validate that all input values are within the acceptable range.
 
         Args:
             *values: variables to validate
@@ -27,9 +28,7 @@ class Calculator:
                     f"({MIN_VALUE}, {MAX_VALUE})"
                 )
             if value is None:
-                raise InvalidInputException(
-                    f"Input value {value} is empty"
-                )
+                raise InvalidInputException(f"Input value {value} is empty")
 
     def add(self, a, b):
         """Add two numbers.
@@ -97,8 +96,3 @@ class Calculator:
         if b == 0:
             raise ValueError("Cannot divide by zero")
         return a / b
-
-
-
-
-

@@ -125,9 +125,7 @@ class TestAddition:
         assert pytest.raises(InvalidInputException, lambda: calc.add(a, b))
 
 
-
 class TestSubtraction:
-
     def test_subtract_positive_numbers(self):
         # Arrange
         calc = Calculator()
@@ -235,6 +233,7 @@ class TestSubtraction:
         # Assert
         assert pytest.raises(InvalidInputException, lambda: calc.subtract(a, b))
 
+
 class TestMultiplication:
     """Tests for the multiply method."""
 
@@ -268,6 +267,7 @@ class TestMultiplication:
         # Assert
         assert pytest.raises(InvalidInputException, lambda: calc.multiply(a, b))
 
+
 class TestDivision:
     """Tests for the divide method."""
 
@@ -276,7 +276,7 @@ class TestDivision:
         calc = Calculator()
         a = 2.5
         b = 0.5
-        expected =  5
+        expected = 5
 
         # Act
         result = calc.divide(a, b)
@@ -289,7 +289,7 @@ class TestDivision:
         calc = Calculator()
         a = 2.5
         b = -0.5
-        expected =  -5
+        expected = -5
 
         # Act
         result = calc.divide(a, b)
@@ -322,4 +322,3 @@ class TestDivision:
         b = -1000001
         # Assert
         assert pytest.raises(InvalidInputException, lambda: calc.divide(a, b))
-
