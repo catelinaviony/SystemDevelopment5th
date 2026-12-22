@@ -26,7 +26,7 @@ class Calculator:
                     f"Input value {value} is outside valid range "
                     f"({MIN_VALUE}, {MAX_VALUE})"
                 )
-            if value == None:
+            if value is None:
                 raise InvalidInputException(
                     f"Input value {value} is empty"
                 )
